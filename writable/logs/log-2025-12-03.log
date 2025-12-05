@@ -1,0 +1,951 @@
+DEBUG - 2025-12-03 09:17:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 09:17:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-03 09:18:37 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'perpus_db', 3306, '', 0)
+#1 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\BaseModel.php(715): CodeIgniter\Model->doFirst()
+#6 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Models\UserModel.php(25): CodeIgniter\BaseModel->first()
+#7 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Controllers\Auth.php(17): App\Models\UserModel->getUser('admin')
+#8 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Auth->login()
+#9 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#10 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\mubar\\...')
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\BaseModel.php(715): CodeIgniter\Model->doFirst()
+#5 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Models\UserModel.php(25): CodeIgniter\BaseModel->first()
+#6 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Controllers\Auth.php(17): App\Models\UserModel->getUser('admin')
+#7 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Auth->login()
+#8 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#9 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\mubar\\...')
+#14 {main}
+CRITICAL - 2025-12-03 09:18:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: auth/login]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(715): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Models\UserModel.php(25): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Auth.php(17): App\Models\UserModel->getUser('admin')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+ERROR - 2025-12-03 09:18:42 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'perpus_db', 3306, '', 0)
+#1 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\BaseModel.php(715): CodeIgniter\Model->doFirst()
+#6 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Models\UserModel.php(25): CodeIgniter\BaseModel->first()
+#7 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Controllers\Auth.php(17): App\Models\UserModel->getUser('admin')
+#8 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Auth->login()
+#9 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#10 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\mubar\\...')
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\BaseModel.php(715): CodeIgniter\Model->doFirst()
+#5 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Models\UserModel.php(25): CodeIgniter\BaseModel->first()
+#6 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Controllers\Auth.php(17): App\Models\UserModel->getUser('admin')
+#7 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Auth->login()
+#8 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+#9 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\mubar\\...')
+#14 {main}
+CRITICAL - 2025-12-03 09:18:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: POST, Route: auth/login]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `username` = :username:
+ LIMIT 1', [...], false)
+ 3 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(715): CodeIgniter\Model->doFirst()
+ 5 APPPATH\Models\UserModel.php(25): CodeIgniter\BaseModel->first()
+ 6 APPPATH\Controllers\Auth.php(17): App\Models\UserModel->getUser('admin')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth->login()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-03 09:19:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 09:19:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 09:19:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 09:19:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 09:25:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 09:50:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:00:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:00:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:00:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:00:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:02:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:02:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:35:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:52:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:52:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:52:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-03 10:52:38 --> mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist in C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+#8 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Loan->index()
+#9 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+#10 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\mubar\\...')
+#15 {main}
+CRITICAL - 2025-12-03 10:52:38 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+[Method: GET, Route: peminjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 10:52:38 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 10:52:38 --> [Caused by] mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `peminjaman`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-03 10:52:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:52:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:52:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:52:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-03 10:52:54 --> mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist in C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+#8 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Loan->index()
+#9 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+#10 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\mubar\\...')
+#15 {main}
+CRITICAL - 2025-12-03 10:52:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+[Method: GET, Route: peminjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 10:52:54 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 10:52:54 --> [Caused by] mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `peminjaman`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-03 10:53:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:53:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-03 10:53:06 --> mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist in C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+#8 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Loan->index()
+#9 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+#10 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\mubar\\...')
+#15 {main}
+CRITICAL - 2025-12-03 10:53:06 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+[Method: GET, Route: peminjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 10:53:06 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 10:53:06 --> [Caused by] mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `peminjaman`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-03 10:53:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-03 10:53:14 --> mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist in C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+#8 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Loan->index()
+#9 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+#10 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\mubar\\...')
+#15 {main}
+CRITICAL - 2025-12-03 10:53:14 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+[Method: GET, Route: peminjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 10:53:14 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 10:53:14 --> [Caused by] mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `peminjaman`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-03 10:53:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:56:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:56:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-03 10:56:28 --> mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist in C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+#8 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Loan->index()
+#9 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+#10 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\mubar\\...')
+#15 {main}
+CRITICAL - 2025-12-03 10:56:28 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+[Method: GET, Route: peminjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 10:56:28 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 10:56:28 --> [Caused by] mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `peminjaman`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-03 10:59:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 10:59:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-03 10:59:41 --> mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist in C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+#8 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Loan->index()
+#9 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+#10 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\mubar\\...')
+#15 {main}
+CRITICAL - 2025-12-03 10:59:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+[Method: GET, Route: peminjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 10:59:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 10:59:41 --> [Caused by] mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `peminjaman`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-03 11:00:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 11:00:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 11:00:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-03 11:00:54 --> mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist in C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+#8 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Loan->index()
+#9 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+#10 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\mubar\\...')
+#15 {main}
+CRITICAL - 2025-12-03 11:00:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+[Method: GET, Route: peminjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 11:00:54 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 11:00:54 --> [Caused by] mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `peminjaman`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-03 12:57:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 12:58:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 12:58:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 12:58:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 12:58:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-03 12:58:05 --> mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist in C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+#8 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Loan->index()
+#9 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+#10 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\mubar\\...')
+#15 {main}
+CRITICAL - 2025-12-03 12:58:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+[Method: GET, Route: peminjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 12:58:05 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 12:58:05 --> [Caused by] mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `peminjaman`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-03 12:59:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 12:59:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 14:27:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 14:27:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 14:27:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-03 14:27:05 --> mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist in C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\app\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+#8 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Loan->index()
+#9 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+#10 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\mubar\OneDrive\Desktop\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\mubar\\...')
+#15 {main}
+CRITICAL - 2025-12-03 14:27:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+[Method: GET, Route: peminjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 14:27:05 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-03 14:27:05 --> [Caused by] mysqli_sql_exception: Table 'perpus_db.peminjaman' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `peminjaman`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `peminjaman`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `peminjaman`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `peminjaman`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\LoanModel.php(14): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Loan.php(19): App\Models\LoanModel->getLoans()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\mubar\\OneDrive\\Desktop\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-03 14:30:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:02:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:02:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:19:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:28:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:53:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:53:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:53:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:53:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:53:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:07:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:11:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:11:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:12:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:12:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:12:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:12:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:12:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:13:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:14:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:14:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:14:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:14:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:14:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:16:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:16:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:16:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:16:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:23:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:25:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:34:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:34:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:34:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:34:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:41:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:41:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:41:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:41:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:49:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:49:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:49:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:49:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:49:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:49:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 17:08:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 17:16:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 17:16:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 17:16:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 17:16:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:05:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:07:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:07:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:07:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:07:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:12:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:12:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:12:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:12:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:12:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:13:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:13:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:13:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:13:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:13:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:13:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:13:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 18:14:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:16:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:16:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:16:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:16:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:16:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:16:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:16:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:16:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:16:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:16:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:16:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:16:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:16:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:16:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:17:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:17:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:17:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:17:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:21:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:21:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:21:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:21:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:23:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:23:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:23:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:23:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:29:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:29:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:30:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:30:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:45:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:45:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:45:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:45:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:58:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:58:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:58:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 19:58:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 20:12:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 20:12:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

@@ -1,0 +1,965 @@
+DEBUG - 2025-12-05 04:23:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 04:26:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 04:31:24 --> CodeIgniter\HTTP\Exceptions\HTTPException: Failed to parse JSON string. Error: Syntax error
+[Method: POST, Route: auth/login]
+in SYSTEMPATH\HTTP\IncomingRequest.php on line 534.
+ 1 SYSTEMPATH\HTTP\IncomingRequest.php(534): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidJSON('Syntax error')
+ 2 APPPATH\Controllers\Auth.php(19): CodeIgniter\HTTP\IncomingRequest->getJSON()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth->login()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-05 04:32:50 --> CodeIgniter\HTTP\Exceptions\HTTPException: Failed to parse JSON string. Error: Syntax error
+[Method: POST, Route: auth/login]
+in SYSTEMPATH\HTTP\IncomingRequest.php on line 534.
+ 1 SYSTEMPATH\HTTP\IncomingRequest.php(534): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidJSON('Syntax error')
+ 2 APPPATH\Controllers\Auth.php(19): CodeIgniter\HTTP\IncomingRequest->getJSON()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth->login()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 04:33:30 --> Login attempt for username: test
+DEBUG - 2025-12-05 04:33:30 --> Login failed for username: test
+CRITICAL - 2025-12-05 04:34:02 --> CodeIgniter\HTTP\Exceptions\HTTPException: Failed to parse JSON string. Error: Syntax error
+[Method: POST, Route: auth/register]
+in SYSTEMPATH\HTTP\IncomingRequest.php on line 534.
+ 1 SYSTEMPATH\HTTP\IncomingRequest.php(534): CodeIgniter\HTTP\Exceptions\HTTPException::forInvalidJSON('Syntax error')
+ 2 APPPATH\Controllers\Auth.php(86): CodeIgniter\HTTP\IncomingRequest->getJSON()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Auth->register()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Auth))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 04:34:50 --> Login attempt for username: newuser
+DEBUG - 2025-12-05 04:34:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 04:34:50 --> Login successful for user ID: 6
+DEBUG - 2025-12-05 04:34:58 --> Login attempt for username: newuser
+DEBUG - 2025-12-05 04:34:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 04:34:58 --> Login successful for user ID: 6
+DEBUG - 2025-12-05 04:35:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 04:35:09 --> Session logged_in: true
+DEBUG - 2025-12-05 04:35:09 --> Session user_id: 6
+DEBUG - 2025-12-05 04:35:09 --> Query result: [{"id":"2","judul_buku":"Database MySQL","penerbit":"PT Elex Media","tahun_terbit":"2022","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"}]
+DEBUG - 2025-12-05 04:35:09 --> Books count: 6
+DEBUG - 2025-12-05 04:35:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 04:35:17 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 04:35:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 04:35:37 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 04:37:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 04:37:49 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 05:28:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-05 05:28:47 --> mysqli_sql_exception: Unknown column 'peminjaman.id' in 'field list' in C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `peminja...', 0)
+#1 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `peminja...')
+#2 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `peminja...')
+#3 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `peminja...', Array, false)
+#4 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\app\Models\LoanModel.php(18): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\app\Controllers\Loan.php(34): App\Models\LoanModel->getLoans()
+#8 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Loan->index()
+#9 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+#10 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\PTDRa\\...')
+#15 {main}
+CRITICAL - 2025-12-05 05:28:47 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'peminjaman.id' in 'field list'
+[Method: GET, Route: peminjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `peminjaman`.`id` as `id`, `peminjaman`.*, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\LoanModel.php(18): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Loan.php(34): App\Models\LoanModel->getLoans()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-05 05:28:47 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'peminjaman.id' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `peminjaman`.`id` as `id`, `peminjaman`.*, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `peminjaman`.`id` as `id`, `peminjaman`.*, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `peminjaman`.`id` as `id`, `peminjaman`.*, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\LoanModel.php(18): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Loan.php(34): App\Models\LoanModel->getLoans()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-05 05:28:47 --> [Caused by] mysqli_sql_exception: Unknown column 'peminjaman.id' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `peminjaman`.`id` as `id`, `peminjaman`.*, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `peminjaman`.`id` as `id`, `peminjaman`.*, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `peminjaman`.`id` as `id`, `peminjaman`.*, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `peminjaman`.`id` as `id`, `peminjaman`.*, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\LoanModel.php(18): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Loan.php(34): App\Models\LoanModel->getLoans()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 05:30:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 05:30:53 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 05:31:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 05:31:57 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 05:35:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 05:35:57 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 05:36:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 05:38:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 06:15:45 --> Login attempt for username: admin
+DEBUG - 2025-12-05 06:15:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 06:15:45 --> Login successful for user ID: 1
+DEBUG - 2025-12-05 06:15:57 --> Login attempt for username: admin
+DEBUG - 2025-12-05 06:15:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 06:15:57 --> Login successful for user ID: 1
+DEBUG - 2025-12-05 06:18:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 06:18:29 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 06:19:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-05 06:19:40 --> mysqli_sql_exception: Unknown column 'peminjaman.id' in 'field list' in C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `peminja...', 0)
+#1 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `peminja...')
+#2 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `peminja...')
+#3 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `peminja...', Array, false)
+#4 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\app\Models\LoanModel.php(17): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\app\Controllers\Loan.php(34): App\Models\LoanModel->getLoans()
+#8 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Loan->index()
+#9 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+#10 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\PTDRa\\...')
+#15 {main}
+CRITICAL - 2025-12-05 06:19:40 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'peminjaman.id' in 'field list'
+[Method: GET, Route: peminjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `peminjaman`.`id`, `peminjaman`.`id_user`, `peminjaman`.`tanggal_pinjam`, `peminjaman`.`tanggal_kembali`, `peminjaman`.`created_at`, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\LoanModel.php(17): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Loan.php(34): App\Models\LoanModel->getLoans()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-05 06:19:40 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'peminjaman.id' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `peminjaman`.`id`, `peminjaman`.`id_user`, `peminjaman`.`tanggal_pinjam`, `peminjaman`.`tanggal_kembali`, `peminjaman`.`created_at`, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `peminjaman`.`id`, `peminjaman`.`id_user`, `peminjaman`.`tanggal_pinjam`, `peminjaman`.`tanggal_kembali`, `peminjaman`.`created_at`, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `peminjaman`.`id`, `peminjaman`.`id_user`, `peminjaman`.`tanggal_pinjam`, `peminjaman`.`tanggal_kembali`, `peminjaman`.`created_at`, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\LoanModel.php(17): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Loan.php(34): App\Models\LoanModel->getLoans()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-05 06:19:40 --> [Caused by] mysqli_sql_exception: Unknown column 'peminjaman.id' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `peminjaman`.`id`, `peminjaman`.`id_user`, `peminjaman`.`tanggal_pinjam`, `peminjaman`.`tanggal_kembali`, `peminjaman`.`created_at`, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `peminjaman`.`id`, `peminjaman`.`id_user`, `peminjaman`.`tanggal_pinjam`, `peminjaman`.`tanggal_kembali`, `peminjaman`.`created_at`, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `peminjaman`.`id`, `peminjaman`.`id_user`, `peminjaman`.`tanggal_pinjam`, `peminjaman`.`tanggal_kembali`, `peminjaman`.`created_at`, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `peminjaman`.`id`, `peminjaman`.`id_user`, `peminjaman`.`tanggal_pinjam`, `peminjaman`.`tanggal_kembali`, `peminjaman`.`created_at`, `users`.`username` as `nama_user`
+FROM `peminjaman`
+LEFT JOIN `users` ON `users`.`id` = `peminjaman`.`id_user`
+ORDER BY `peminjaman`.`created_at` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\LoanModel.php(17): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Loan.php(34): App\Models\LoanModel->getLoans()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 06:21:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:26:11 --> Login attempt for username: admin
+DEBUG - 2025-12-05 07:26:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:26:11 --> Login successful for user ID: 1
+DEBUG - 2025-12-05 07:26:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 07:26:13 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 07:26:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:26:13 --> Session logged_in: true
+DEBUG - 2025-12-05 07:26:13 --> Session user_id: 1
+DEBUG - 2025-12-05 07:26:13 --> Query result: [{"id":"2","judul_buku":"Database MySQL","penerbit":"PT Elex Media","tahun_terbit":"2022","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"}]
+DEBUG - 2025-12-05 07:26:13 --> Books count: 6
+DEBUG - 2025-12-05 07:26:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:26:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:26:13 --> Session logged_in: true
+DEBUG - 2025-12-05 07:26:13 --> Session user_id: 1
+DEBUG - 2025-12-05 07:26:13 --> Query result: [{"id":"2","judul_buku":"Database MySQL","penerbit":"PT Elex Media","tahun_terbit":"2022","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"}]
+DEBUG - 2025-12-05 07:26:13 --> Books count: 6
+DEBUG - 2025-12-05 07:27:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:27:13 --> Session logged_in: true
+DEBUG - 2025-12-05 07:27:13 --> Session user_id: 1
+DEBUG - 2025-12-05 07:27:13 --> Query result: [{"id":"2","judul_buku":"Database MySQL","penerbit":"PT Elex Media","tahun_terbit":"2022","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"}]
+DEBUG - 2025-12-05 07:27:13 --> Books count: 6
+DEBUG - 2025-12-05 07:27:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-05 07:27:24 --> mysqli_sql_exception: Unknown column 'status' in 'field list' in C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `de...', 0)
+#1 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `de...')
+#2 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `de...')
+#3 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `de...', Array, false)
+#4 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, false)
+#7 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\app\Controllers\Loan.php(207): CodeIgniter\BaseModel->save(Array)
+#9 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Loan->create()
+#10 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+#11 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#13 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\PTDRa\\...')
+#16 {main}
+CRITICAL - 2025-12-05 07:27:24 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'status' in 'field list'
+[Method: POST, Route: peminjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (:id_peminjaman:, :id_buku:, :jumlah_pinjam:, :status:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], false)
+ 5 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 6 APPPATH\Controllers\Loan.php(207): CodeIgniter\BaseModel->save([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->create()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-05 07:27:24 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'status' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (3, \'2\', 1, \'dipinjam\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (3, \'2\', 1, \'dipinjam\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (:id_peminjaman:, :id_buku:, :jumlah_pinjam:, :status:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], false)
+ 7 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 8 APPPATH\Controllers\Loan.php(207): CodeIgniter\BaseModel->save([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->create()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-05 07:27:24 --> [Caused by] mysqli_sql_exception: Unknown column 'status' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (3, \'2\', 1, \'dipinjam\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (3, \'2\', 1, \'dipinjam\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (3, \'2\', 1, \'dipinjam\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (:id_peminjaman:, :id_buku:, :jumlah_pinjam:, :status:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Loan.php(207): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->create()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 07:28:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:28:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:28:31 --> Session logged_in: true
+DEBUG - 2025-12-05 07:28:31 --> Session user_id: 1
+DEBUG - 2025-12-05 07:28:31 --> Query result: [{"id":"2","judul_buku":"Database MySQL","penerbit":"PT Elex Media","tahun_terbit":"2022","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 07:28:31 --> Books count: 7
+DEBUG - 2025-12-05 07:28:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-05 07:28:49 --> mysqli_sql_exception: Unknown column 'status' in 'field list' in C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `de...', 0)
+#1 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `de...')
+#2 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `de...')
+#3 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `de...', Array, false)
+#4 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, false)
+#7 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\app\Controllers\Loan.php(207): CodeIgniter\BaseModel->save(Array)
+#9 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(933): App\Controllers\Loan->create()
+#10 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+#11 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#13 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 C:\Users\PTDRa\Project_Perpus\perpusBACKEND\system\rewrite.php(44): require_once('C:\\Users\\PTDRa\\...')
+#16 {main}
+CRITICAL - 2025-12-05 07:28:49 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'status' in 'field list'
+[Method: POST, Route: peminjaman]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (:id_peminjaman:, :id_buku:, :jumlah_pinjam:, :status:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], false)
+ 5 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 6 APPPATH\Controllers\Loan.php(207): CodeIgniter\BaseModel->save([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->create()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-05 07:28:49 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'status' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (4, \'2\', 1, \'dipinjam\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (4, \'2\', 1, \'dipinjam\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (:id_peminjaman:, :id_buku:, :jumlah_pinjam:, :status:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], false)
+ 7 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 8 APPPATH\Controllers\Loan.php(207): CodeIgniter\BaseModel->save([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->create()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+CRITICAL - 2025-12-05 07:28:49 --> [Caused by] mysqli_sql_exception: Unknown column 'status' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (4, \'2\', 1, \'dipinjam\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (4, \'2\', 1, \'dipinjam\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (4, \'2\', 1, \'dipinjam\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `detail_pinjam` (`id_peminjaman`, `id_buku`, `jumlah_pinjam`, `status`) VALUES (:id_peminjaman:, :id_buku:, :jumlah_pinjam:, :status:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(751): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Loan.php(207): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->create()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 07:29:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:29:28 --> Login attempt for username: admin
+DEBUG - 2025-12-05 07:29:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:29:28 --> Login successful for user ID: 1
+DEBUG - 2025-12-05 07:29:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 07:29:31 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 07:29:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:29:31 --> Session logged_in: true
+DEBUG - 2025-12-05 07:29:31 --> Session user_id: 1
+DEBUG - 2025-12-05 07:29:31 --> Query result: [{"id":"2","judul_buku":"Database MySQL","penerbit":"PT Elex Media","tahun_terbit":"2022","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 07:29:31 --> Books count: 7
+DEBUG - 2025-12-05 07:29:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:29:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:29:32 --> Session logged_in: true
+DEBUG - 2025-12-05 07:29:32 --> Session user_id: 1
+DEBUG - 2025-12-05 07:29:32 --> Query result: [{"id":"2","judul_buku":"Database MySQL","penerbit":"PT Elex Media","tahun_terbit":"2022","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 07:29:32 --> Books count: 7
+DEBUG - 2025-12-05 07:53:56 --> Login attempt for username: admin
+DEBUG - 2025-12-05 07:53:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:53:56 --> Login successful for user ID: 1
+DEBUG - 2025-12-05 07:53:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 07:53:58 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 07:53:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:53:58 --> Session logged_in: true
+DEBUG - 2025-12-05 07:53:58 --> Session user_id: 1
+DEBUG - 2025-12-05 07:53:58 --> Query result: [{"id":"2","judul_buku":"Database MySQL","penerbit":"PT Elex Media","tahun_terbit":"2022","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 07:53:58 --> Books count: 7
+DEBUG - 2025-12-05 07:53:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:53:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:53:58 --> Session logged_in: true
+DEBUG - 2025-12-05 07:53:58 --> Session user_id: 1
+DEBUG - 2025-12-05 07:53:58 --> Query result: [{"id":"2","judul_buku":"Database MySQL","penerbit":"PT Elex Media","tahun_terbit":"2022","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 07:53:58 --> Books count: 7
+DEBUG - 2025-12-05 07:54:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:54:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:54:28 --> Session logged_in: true
+DEBUG - 2025-12-05 07:54:28 --> Session user_id: 1
+DEBUG - 2025-12-05 07:54:28 --> Query result: [{"id":"2","judul_buku":"Database MySQL","penerbit":"PT Elex Media","tahun_terbit":"2022","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 07:54:28 --> Books count: 7
+DEBUG - 2025-12-05 07:54:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:54:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 07:54:28 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 07:56:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:56:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:56:12 --> Session logged_in: true
+DEBUG - 2025-12-05 07:56:12 --> Session user_id: 1
+DEBUG - 2025-12-05 07:56:12 --> Query result: [{"id":"2","judul_buku":"Database MySQL","penerbit":"PT Elex Media","tahun_terbit":"2022","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 07:56:12 --> Books count: 7
+DEBUG - 2025-12-05 07:56:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 07:56:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 07:56:12 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 08:56:49 --> Login attempt for username: admin
+DEBUG - 2025-12-05 08:56:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 08:56:49 --> Login successful for user ID: 1
+DEBUG - 2025-12-05 08:56:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 08:56:51 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 08:56:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 08:56:51 --> Session logged_in: true
+DEBUG - 2025-12-05 08:56:51 --> Session user_id: 1
+DEBUG - 2025-12-05 08:56:51 --> Query result: [{"id":"2","judul_buku":"Database MySQL","penerbit":"PT Elex Media","tahun_terbit":"2022","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 08:56:51 --> Books count: 7
+DEBUG - 2025-12-05 08:56:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 08:56:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 08:56:52 --> Session logged_in: true
+DEBUG - 2025-12-05 08:56:52 --> Session user_id: 1
+DEBUG - 2025-12-05 08:56:52 --> Query result: [{"id":"2","judul_buku":"Database MySQL","penerbit":"PT Elex Media","tahun_terbit":"2022","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 08:56:52 --> Books count: 7
+DEBUG - 2025-12-05 08:57:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:02:18 --> Login attempt for username: admin
+DEBUG - 2025-12-05 09:02:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:02:18 --> Login successful for user ID: 1
+DEBUG - 2025-12-05 09:02:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 09:02:20 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 09:02:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:02:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:02:20 --> Session logged_in: true
+DEBUG - 2025-12-05 09:02:20 --> Session user_id: 1
+DEBUG - 2025-12-05 09:02:20 --> Query result: [{"id":"2","judul_buku":"Database MySQL","penerbit":"PT Elex Media","tahun_terbit":"2022","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 09:02:20 --> Books count: 7
+DEBUG - 2025-12-05 09:02:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:02:20 --> Session logged_in: true
+DEBUG - 2025-12-05 09:02:20 --> Session user_id: 1
+DEBUG - 2025-12-05 09:02:20 --> Query result: [{"id":"2","judul_buku":"Database MySQL","penerbit":"PT Elex Media","tahun_terbit":"2022","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 09:02:20 --> Books count: 7
+DEBUG - 2025-12-05 09:12:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:12:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:12:17 --> Session logged_in: true
+DEBUG - 2025-12-05 09:12:17 --> Session user_id: 1
+DEBUG - 2025-12-05 09:12:17 --> Query result: [{"id":"3","judul_buku":"JavaScript Modern","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-03 23:41:35"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 09:12:17 --> Books count: 6
+DEBUG - 2025-12-05 09:12:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:12:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:12:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:12:30 --> Session logged_in: true
+DEBUG - 2025-12-05 09:12:30 --> Session user_id: 1
+DEBUG - 2025-12-05 09:12:30 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 09:12:30 --> Books count: 6
+DEBUG - 2025-12-05 09:36:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 09:36:23 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 09:38:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 09:38:35 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 09:38:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 09:38:37 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 09:39:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:39:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:39:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:39:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:39:30 --> Session logged_in: true
+DEBUG - 2025-12-05 09:39:30 --> Session user_id: 1
+DEBUG - 2025-12-05 09:39:30 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 09:39:30 --> Books count: 6
+DEBUG - 2025-12-05 09:39:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:39:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 09:39:30 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 09:52:50 --> Login attempt for username: admin
+DEBUG - 2025-12-05 09:52:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:52:50 --> Login successful for user ID: 1
+DEBUG - 2025-12-05 09:52:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 09:52:52 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 09:52:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:52:52 --> Session logged_in: true
+DEBUG - 2025-12-05 09:52:52 --> Session user_id: 1
+DEBUG - 2025-12-05 09:52:52 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 09:52:52 --> Books count: 6
+DEBUG - 2025-12-05 09:52:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:52:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:52:53 --> Session logged_in: true
+DEBUG - 2025-12-05 09:52:53 --> Session user_id: 1
+DEBUG - 2025-12-05 09:52:53 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 09:52:53 --> Books count: 6
+DEBUG - 2025-12-05 09:53:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 09:53:22 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 09:53:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 09:53:29 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 09:55:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 09:55:31 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 09:55:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:55:31 --> Session logged_in: true
+DEBUG - 2025-12-05 09:55:31 --> Session user_id: 1
+DEBUG - 2025-12-05 09:55:31 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 09:55:31 --> Books count: 6
+DEBUG - 2025-12-05 09:55:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:55:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:55:32 --> Session logged_in: true
+DEBUG - 2025-12-05 09:55:32 --> Session user_id: 1
+DEBUG - 2025-12-05 09:55:32 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 09:55:32 --> Books count: 6
+DEBUG - 2025-12-05 09:55:59 --> Login attempt for username: admin
+DEBUG - 2025-12-05 09:55:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:55:59 --> Login successful for user ID: 1
+DEBUG - 2025-12-05 09:56:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 09:56:01 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 09:56:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:56:01 --> Session logged_in: true
+DEBUG - 2025-12-05 09:56:01 --> Session user_id: 1
+DEBUG - 2025-12-05 09:56:01 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 09:56:01 --> Books count: 6
+DEBUG - 2025-12-05 09:56:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:56:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:56:02 --> Session logged_in: true
+DEBUG - 2025-12-05 09:56:02 --> Session user_id: 1
+DEBUG - 2025-12-05 09:56:02 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 09:56:02 --> Books count: 6
+DEBUG - 2025-12-05 09:58:46 --> Login attempt for username: admin
+DEBUG - 2025-12-05 09:58:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:58:46 --> Login successful for user ID: 1
+DEBUG - 2025-12-05 09:58:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 09:58:48 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 09:58:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:58:48 --> Session logged_in: true
+DEBUG - 2025-12-05 09:58:48 --> Session user_id: 1
+DEBUG - 2025-12-05 09:58:48 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 09:58:48 --> Books count: 6
+DEBUG - 2025-12-05 09:58:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:58:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 09:58:49 --> Session logged_in: true
+DEBUG - 2025-12-05 09:58:49 --> Session user_id: 1
+DEBUG - 2025-12-05 09:58:49 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 09:58:49 --> Books count: 6
+DEBUG - 2025-12-05 09:58:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 09:58:51 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 10:01:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 10:01:37 --> Login attempt for username: admin
+DEBUG - 2025-12-05 10:01:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 10:01:37 --> Login successful for user ID: 1
+DEBUG - 2025-12-05 10:01:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 10:01:39 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 10:01:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 10:01:39 --> Session logged_in: true
+DEBUG - 2025-12-05 10:01:39 --> Session user_id: 1
+DEBUG - 2025-12-05 10:01:40 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 10:01:40 --> Books count: 6
+DEBUG - 2025-12-05 10:01:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 10:01:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 10:01:40 --> Session logged_in: true
+DEBUG - 2025-12-05 10:01:40 --> Session user_id: 1
+DEBUG - 2025-12-05 10:01:40 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 10:01:40 --> Books count: 6
+DEBUG - 2025-12-05 10:01:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 10:01:42 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 10:06:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 10:06:47 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 10:07:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 10:07:14 --> Session logged_in: true
+DEBUG - 2025-12-05 10:07:14 --> Session user_id: 1
+DEBUG - 2025-12-05 10:07:14 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 10:07:14 --> Books count: 6
+DEBUG - 2025-12-05 10:07:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 10:07:39 --> Session logged_in: true
+DEBUG - 2025-12-05 10:07:39 --> Session user_id: 1
+DEBUG - 2025-12-05 10:07:39 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 10:07:39 --> Books count: 6
+DEBUG - 2025-12-05 10:07:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 10:07:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 10:07:59 --> Session logged_in: true
+DEBUG - 2025-12-05 10:07:59 --> Session user_id: 1
+DEBUG - 2025-12-05 10:07:59 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 10:07:59 --> Books count: 6
+DEBUG - 2025-12-05 10:07:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 10:07:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 10:07:59 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
+DEBUG - 2025-12-05 10:11:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 10:11:15 --> Session logged_in: true
+DEBUG - 2025-12-05 10:11:15 --> Session user_id: 1
+DEBUG - 2025-12-05 10:11:15 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 10:11:15 --> Books count: 6
+DEBUG - 2025-12-05 10:11:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 10:11:17 --> Session logged_in: true
+DEBUG - 2025-12-05 10:11:17 --> Session user_id: 1
+DEBUG - 2025-12-05 10:11:17 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 10:11:17 --> Books count: 6
+DEBUG - 2025-12-05 10:11:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 10:11:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 10:11:43 --> Session logged_in: true
+DEBUG - 2025-12-05 10:11:43 --> Session user_id: 1
+DEBUG - 2025-12-05 10:11:43 --> Query result: [{"id":"3","judul_buku":"JavaScript ","penerbit":"PT Informatika","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-03 23:41:35","updated_at":"2025-12-05 16:12:30"},{"id":"5","judul_buku":"bumi","penerbit":null,"tahun_terbit":null,"created_by":"3","created_at":"2025-12-04 09:23:07","updated_at":"2025-12-05 10:12:00"},{"id":"6","judul_buku":"Langit","penerbit":"Tereliye","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-04 09:44:15","updated_at":"2025-12-04 09:44:15"},{"id":"7","judul_buku":"laskar","penerbit":"gk tahu","tahun_terbit":"2019","created_by":"3","created_at":"2025-12-04 09:57:24","updated_at":"2025-12-04 09:57:24"},{"id":"8","judul_buku":"Belajar CodeIgniter 4","penerbit":"Penerbit IT","tahun_terbit":"2024","created_by":"1","created_at":"2025-12-05 09:48:39","updated_at":"2025-12-05 09:48:39"},{"id":"9","judul_buku":"Mengenal Ia Lebih Dekat","penerbit":"Jono","tahun_terbit":"2020","created_by":"1","created_at":"2025-12-05 14:28:31","updated_at":"2025-12-05 14:28:31"}]
+DEBUG - 2025-12-05 10:11:43 --> Books count: 6
+DEBUG - 2025-12-05 10:11:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-05 10:11:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-12-05 10:11:44 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: peminjaman]
+in APPPATH\Controllers\Loan.php on line 41.
+ 1 APPPATH\Controllers\Loan.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\app\\Controllers\\Loan.php', 41)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Loan->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Loan))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\PTDRa\\Project_Perpus\\perpusBACKEND\\public\\index.php')
